@@ -34,6 +34,107 @@ const bibliografiaOzono = [
 
 export const articoli: Articolo[] = [
   {
+    slug: "male-al-ginocchio-artrosi",
+    titolo: "Male al ginocchio: è davvero solo artrosi?",
+    descrizione:
+      "Male al ginocchio e artrosi: perché il dolore non dipende solo dalla cartilagine, quando preoccuparsi e come ozonoterapia e osteopatia si integrano.",
+    immagine: "/images/blog-ginocchio-artrosi.jpg",
+    categoria: "Ozonoterapia",
+    data: "2026-11-30",
+    bibliografia: [
+      "National Institute for Health and Care Excellence (NICE). Osteoarthritis in over 16s: diagnosis and management. NICE guideline NG226, 2022.",
+      "Kolasinski SL, et al. 2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. Arthritis Care & Research. 2020;72(2):149-162.",
+      "Sconza C, et al. Oxygen-ozone therapy for the treatment of knee osteoarthritis: a systematic review of randomized controlled trials. Arthroscopy. 2020;36(1):277-286.",
+      "Raeissadat SA, et al. Intra-articular ozone or hyaluronic acid injection: which one is superior in patients with knee osteoarthritis? A 6-month randomized clinical trial. Journal of Pain Research. 2018;11:111-117.",
+      "Costa T, Rodrigues-Manica S, et al. Ozone Therapy in Knee Osteoarthritis: A Systematic Review. Acta Médica Portuguesa. 2018;31(10):576-580.",
+      "Bannuru RR, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthritis and Cartilage. 2019;27(11):1578-1589.",
+    ],
+    contenuto: `**Il ginocchio fa male quando si scendono le scale, quando ci si alza dalla sedia, la mattina appena svegli. E la risposta che molti si sentono dare è sempre la stessa: «è l'età, è artrosi».**
+
+A volte è così. Ma l'artrosi non spiega sempre tutto, e soprattutto non vuol dire che non si possa fare nulla.
+
+Proviamo a rispondere alle domande che i pazienti fanno più spesso.
+
+### Perché mi fa male il ginocchio?
+
+Le cause possibili sono molte, e cambiano con l'età e lo stile di vita:
+
+• **artrosi** (gonartrosi): la cartilagine che riveste l'articolazione si usura nel tempo
+• **sovraccarico e tendini**: per esempio il tendine rotuleo o la zampa d'oca, frequenti in chi corre o cammina molto
+• **legamenti crociati e collaterali**: una lesione anche di anni prima può rendere oggi l'articolazione instabile
+• **menisco**: dopo un trauma con torsione del ginocchio, o per usura
+• **dolore della rotula** (femoro-rotuleo), comune anche nei giovani
+• **dolore che arriva da altre zone**: la zona lombare, l'anca, il bacino, la caviglia o il piede
+
+Proprio quest'ultimo punto è spesso sottovalutato.
+
+### Il dolore nasce sempre nel ginocchio?
+
+Non sempre. Il ginocchio sta in mezzo tra la colonna e l'anca, da un lato, e il piede dall'altro: se uno di questi lavora male, il ginocchio compensa e si sovraccarica.
+
+Un appoggio del piede alterato, un'anca rigida o un dolore lombare possono cambiare il modo in cui il peso scarica sull'articolazione, passo dopo passo, per migliaia di passi al giorno.
+
+Per questo vale un principio semplice: **il dolore non sempre nasce dove si sente.** Il ginocchio può essere l'ultimo anello di una catena. Ne parliamo anche nell'articolo [Ozonoterapia con approccio osteopatico](/blog/ozonoterapia-approccio-osteopatico).
+
+### Ho l'artrosi in radiografia: il dolore dipende da quella?
+
+Non è detto. È una delle cose che sorprende di più: il grado di artrosi visibile in radiografia non corrisponde sempre all'intensità del dolore. Ci sono persone con un'artrosi importante e poco dolore, e persone con un'artrosi lieve e molto dolore.
+
+Il dolore dipende anche dall'**infiammazione** dell'articolazione, dalla forza dei muscoli della coscia, dal peso corporeo, dal modo di camminare. Sono tutti aspetti su cui si può lavorare.
+
+### Quando posso aiutarti?
+
+Può essere utile una valutazione in caso di:
+
+• **dolore persistente salendo o scendendo le scale**, alzandosi dalla sedia o dopo una camminata
+• **rigidità al mattino** o dopo essere stati seduti a lungo
+• **artrosi già diagnosticata**, con dolore che limita le attività quotidiane o lo sport
+• **anca, bacino o piede che lavorano male**, con il ginocchio che compensa e si sovraccarica
+• **peso in eccesso**, quando serve un percorso alimentare per ridurre il carico sul ginocchio
+
+### Quando devo preoccuparmi?
+
+Serve invece **in tempi rapidi** il medico di base o, nei casi più gravi, il pronto soccorso o il 118, se:
+
+• il ginocchio è **gonfio, caldo e arrossato**, soprattutto se c'è febbre
+• il dolore è comparso dopo un **trauma** e non si riesce a caricare il peso
+• il ginocchio si **blocca** e non si riesce a distenderlo del tutto
+• il ginocchio **cede** improvvisamente camminando
+• il polpaccio è gonfio e dolente (va esclusa una trombosi)
+
+### Che cosa può fare l'ozonoterapia?
+
+Nell'artrosi del ginocchio l'**ossigeno-ozonoterapia** viene utilizzata con infiltrazioni all'interno dell'articolazione o nei tessuti intorno. Lo scopo è agire sulla componente infiammatoria e dolorosa e favorire il trofismo dei tessuti articolari.
+
+Il suo utilizzo nella gonartrosi è stato studiato in diversi studi clinici e revisioni scientifiche, anche a confronto con altre infiltrazioni come l'acido ialuronico [3][4][5].
+
+### E l'osteopatia?
+
+L'**osteopatia** lavora anche su ciò che sta lontano dal ginocchio: la colonna, l'anca, il bacino, la caviglia, il piede. L'obiettivo è ridurre i compensi che sovraccaricano l'articolazione e recuperare una postura corretta.
+
+Nell'approccio del Dott. Maico Battistello le due discipline sono differenti e sinergiche: non l'una o l'altra, ma due metodiche che si completano nella stessa seduta terapeutica. Numero di sedute e modalità si decidono dopo la valutazione, in base al quadro clinico di ciascuno.
+
+Approfondisci: [Ozonoterapia + Osteopatia](/ozonoterapia-osteopatia)
+
+### Che cosa posso fare io?
+
+Le linee guida internazionali sull'artrosi del ginocchio sono d'accordo su alcuni punti [1][2][6]:
+
+• **muoversi**: il movimento regolare e gli esercizi per rinforzare i muscoli della coscia sono tra le indicazioni più solide
+• **ridurre il peso** se in eccesso: anche pochi chili in meno riducono il carico sul ginocchio
+• **non fermarsi del tutto**: il riposo prolungato indebolisce i muscoli e irrigidisce l'articolazione
+
+L'obiettivo non è «sopportare», ma restare attivi con meno dolore.
+
+### Il primo passo
+
+Lo stesso dolore al ginocchio può avere cause diverse. Per questo il percorso giusto parte da una valutazione completa: del ginocchio, ma anche di come la persona si muove.
+
+Il Dott. Maico Battistello riceve a Marostica, Padova, Schio e Malo. [Prenota una visita](/contatti).
+
+I numeri tra parentesi quadre rimandano ai riferimenti bibliografici qui sotto.`,
+  },
+  {
     slug: "medicina-legale-quando-serve-come-funziona",
     titolo: "Medicina legale: quando serve e come funziona",
     descrizione:
