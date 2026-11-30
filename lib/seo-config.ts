@@ -358,7 +358,9 @@ export function generateLocalSEO(
 
     h1: isMedicinaLegalePadova
       ? "Medico Legale a Padova"
-      : `${serviceLabel} a ${city.name}`,
+      : service.slug === "osteopatia"
+        ? `Osteopata a ${city.name}`
+        : `${serviceLabel} a ${city.name}`,
 
     h2: isMedicinaLegalePadova
       ? "Consulenze e valutazioni di Medicina Legale a Padova"

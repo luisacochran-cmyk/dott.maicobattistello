@@ -3,6 +3,7 @@ import { cities, services, generateLocalSEO } from "@/lib/seo-config"
 import {
   LandingPage,
   LandingSezione,
+  LandingElenco,
   LandingNota,
   LandingLink,
 } from "@/components/landing-layout"
@@ -44,6 +45,12 @@ export default function OsteopatiaSchioPage() {
       intro={
         <>
           <p>
+            A <strong>{city.name}</strong> il Dott. Maico Battistello è{" "}
+            <strong>medico osteopata</strong>: medico chirurgo e osteopata,
+            valuta il dolore anche dal punto di vista clinico e, quando serve,
+            integra l&apos;<strong>ozonoterapia</strong> nella stessa seduta.
+          </p>
+          <p>
             L&apos;<strong>Osteopatia</strong> è una disciplina manuale che si
             basa sulla valutazione e sul trattamento delle disfunzioni che
             possono influire sull&apos;equilibrio e sulla mobilità del corpo.
@@ -72,6 +79,28 @@ export default function OsteopatiaSchioPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <LandingSezione
+        etichetta="Quando rivolgersi"
+        titolo={`Quando rivolgersi a un osteopata a ${city.name}`}
+      >
+        <LandingElenco
+          voci={[
+            "Mal di schiena, lombalgia e colpo della strega",
+            "Cervicale, torcicollo e rigidità del collo",
+            "Sciatica e dolore che scende lungo la gamba",
+            "Dolori a spalla, anca e ginocchio",
+            "Contratture e tensioni muscolari persistenti",
+            "Problemi di postura e compensi dopo traumi o interventi",
+          ]}
+        />
+        <LandingNota>
+          Essendo anche <strong>medico</strong>, il Dott. Battistello valuta
+          il disturbo dal punto di vista clinico: capisce se il trattamento
+          osteopatico è indicato, se conviene integrarlo con
+          l&apos;ozonoterapia o se servono prima altri accertamenti.
+        </LandingNota>
+      </LandingSezione>
+
       <LandingSezione
         etichetta="Area geografica"
         titolo="Osteopatia a Schio e nell'Alto Vicentino"

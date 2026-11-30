@@ -3,6 +3,7 @@ import { cities, services, generateLocalSEO } from "@/lib/seo-config"
 import {
   LandingPage,
   LandingSezione,
+  LandingElenco,
   LandingNota,
   LandingLink,
 } from "@/components/landing-layout"
@@ -44,8 +45,9 @@ export default function OsteopatiaMaloPage() {
       intro={
         <>
           <p>
-            Nell&apos;area di <strong>Malo</strong> il Dott. Maico Battistello,
-            medico chirurgo e osteopata, riceve presso il{" "}
+            Nell&apos;area di <strong>Malo</strong> il Dott. Maico Battistello,{" "}
+            <strong>medico osteopata</strong> (medico chirurgo e osteopata),
+            riceve presso il{" "}
             <strong>Centro Medico Medicalis</strong>, in Via Sile 40 a Monte
             di Malo, a pochi minuti dal centro di Malo.
           </p>
@@ -54,7 +56,8 @@ export default function OsteopatiaMaloPage() {
             per cervicalgia, lombalgia, dolori articolari e limitazioni del
             movimento. Ogni trattamento parte da una valutazione della
             postura e della mobilità, che non si ferma al punto in cui si
-            sente dolore ma considera anche i distretti collegati.
+            sente dolore ma considera anche i distretti collegati. Quando serve, integra
+            l&apos;<strong>ozonoterapia</strong> nella stessa seduta.
           </p>
           <p>
             L&apos;obiettivo è favorire il recupero della{" "}
@@ -72,6 +75,28 @@ export default function OsteopatiaMaloPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <LandingSezione
+        etichetta="Quando rivolgersi"
+        titolo={`Quando rivolgersi a un osteopata a ${city.name}`}
+      >
+        <LandingElenco
+          voci={[
+            "Mal di schiena, lombalgia e colpo della strega",
+            "Cervicale, torcicollo e rigidità del collo",
+            "Sciatica e dolore che scende lungo la gamba",
+            "Dolori a spalla, anca e ginocchio",
+            "Contratture e tensioni muscolari persistenti",
+            "Problemi di postura e compensi dopo traumi o interventi",
+          ]}
+        />
+        <LandingNota>
+          Essendo anche <strong>medico</strong>, il Dott. Battistello valuta
+          il disturbo dal punto di vista clinico: capisce se il trattamento
+          osteopatico è indicato, se conviene integrarlo con
+          l&apos;ozonoterapia o se servono prima altri accertamenti.
+        </LandingNota>
+      </LandingSezione>
+
       <LandingSezione
         etichetta="Area geografica"
         titolo="Un riferimento per Malo e l'Alto Vicentino"
