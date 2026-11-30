@@ -136,8 +136,8 @@ export default function OzoneOsteopathyPage() {
                 </div>
                 <div className="space-y-5 text-lg md:text-xl leading-relaxed text-slate-600 [&_strong]:font-semibold [&_strong]:text-slate-900">
                   <p>
-                    Un dolore che dura nel tempo ha quasi sempre due componenti: una{" "}
-                    <strong>infiammazione</strong> che lo alimenta e un{" "}
+                    Un dolore che dura nel tempo ha quasi sempre due componenti:{" "}
+                    un&apos;<strong>infiammazione</strong> che lo alimenta e un{" "}
                     <strong>problema meccanico</strong> (rigidità, tensioni, compensi) che lo mantiene.
                   </p>
                   <p>
