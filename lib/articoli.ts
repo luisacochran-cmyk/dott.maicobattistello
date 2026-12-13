@@ -34,6 +34,91 @@ const bibliografiaOzono = [
 
 export const articoli: Articolo[] = [
   {
+    slug: "cervicale-braccio-formicola-cervicobrachialgia",
+    titolo: "Cervicale e braccio che formicola: da dove nasce il dolore",
+    descrizione:
+      "Dolore al collo che scende alla spalla o al braccio: cervicalgia e cervicobrachialgia, quando preoccuparsi e come ozonoterapia e osteopatia si integrano.",
+    immagine: "/images/oscervicale.jpg",
+    categoria: "Ozonoterapia + Osteopatia",
+    data: "2026-12-14",
+    bibliografia: [
+      "Blanpied PR, et al. Neck Pain: Revision 2017. Clinical Practice Guidelines. Journal of Orthopaedic & Sports Physical Therapy. 2017;47(7):A1-A83.",
+      "Cohen SP. Epidemiology, diagnosis, and treatment of neck pain. Mayo Clinic Proceedings. 2015;90(2):284-299.",
+    ],
+    contenuto: `**Il collo è rigido e dolorante la mattina. Girare la testa per fare retromarcia diventa difficile. A volte il dolore scende verso la spalla, il braccio, fino alle dita, con formicolio.**
+
+È quello che molti chiamano semplicemente "la cervicale". Ma dietro questa parola ci sono situazioni diverse.
+
+### Che cos'è la cervicalgia?
+
+È il dolore nella zona del collo, il tratto cervicale della colonna. Può essere accompagnato da rigidità, difficoltà a ruotare o piegare la testa, tensione fino alle spalle e, a volte, mal di testa.
+
+Quando il dolore scende lungo il braccio si parla di **cervicobrachialgia**: spesso significa che una radice nervosa del collo è irritata, per esempio da una protrusione o da un'ernia del disco, o dall'artrosi delle vertebre.
+
+### Perché viene?
+
+Le cause più frequenti si sommano tra loro:
+
+• posture mantenute a lungo: computer, telefono, guida
+• tensioni muscolari legate allo stress
+• artrosi delle vertebre cervicali (spondiloartrosi)
+• protrusioni o ernie del disco
+• traumi, come il colpo di frusta
+• problemi di mobilità della parte alta della schiena e delle spalle
+• **problemi masticatori e occlusali**, compreso il serramento dei denti (bruxismo)
+
+E anche qui vale lo stesso principio: **il dolore non sempre nasce dove si sente.** Una schiena dorsale rigida, una spalla che lavora male o problemi di masticazione e di occlusione possono sovraccaricare il collo.
+
+### Quando posso aiutarti?
+
+Può essere utile una valutazione in caso di:
+
+• **collo rigido e dolente** che dura da settimane o si ripresenta spesso
+• **dolore o formicolio che scende** verso la spalla o il braccio, senza perdita di forza
+• **tensione a collo e spalle** legata a postura, computer, guida o stress, a volte con mal di testa
+• **protrusione o ernia cervicale già documentata**, con dolore che non migliora
+• **dolore dopo un colpo di frusta**, anche per la valutazione medico-legale del danno
+
+### Quando devo preoccuparmi?
+
+Serve invece **in tempi rapidi** il medico di base o, nei casi più gravi, il pronto soccorso o il 118, se:
+
+• il braccio o la mano **perdono forza**
+• compaiono **difficoltà a camminare**, a mantenere l'equilibrio o a usare le mani nei gesti fini
+• il dolore è comparso dopo un **trauma** importante
+• c'è **febbre**, un calo di peso senza motivo o una storia di tumore
+• il dolore è fortissimo, notturno e non cambia con le posizioni
+
+### Servono radiografia o risonanza?
+
+Non sempre e non subito. Gli esami servono quando ci sono segnali d'allarme, quando i sintomi al braccio non migliorano o quando il quadro non è chiaro. E vanno letti insieme alla visita: molte persone hanno artrosi o protrusioni cervicali senza alcun dolore.
+
+### Come si inseriscono ozonoterapia e osteopatia?
+
+Nella cervicalgia convivono spesso una **componente infiammatoria** e una **componente meccanica**, fatta di rigidità, tensioni e compensi.
+
+L'**ossigeno-ozonoterapia**, con piccole infiltrazioni nei muscoli paravertebrali del collo, può agire sulla componente infiammatoria e dolorosa.
+
+L'**osteopatia** lavora sulla mobilità del collo e delle spalle, ma anche del tratto dorsale e lombare, del bacino e degli arti inferiori, fino alle caviglie, per ridurre i compensi che mantengono il problema.
+
+Nell'approccio del Dott. Maico Battistello le due discipline sono differenti e sinergiche, e si integrano nella stessa seduta terapeutica. Modalità e numero di sedute si definiscono dopo la valutazione.
+
+Approfondisci: [Ozonoterapia + Osteopatia](/ozonoterapia-osteopatia)
+
+### Che cosa posso fare io?
+
+• **muovere il collo** con dolcezza, senza forzare: l'immobilità prolungata e il collare, se non prescritti, irrigidiscono di più
+• **fare pause** dal computer e dal telefono, alzando lo schermo all'altezza degli occhi
+• **curare il sonno** e un cuscino che mantenga il collo allineato
+• dare spazio alla **gestione dello stress**, per esempio con tecniche di meditazione: lo stress si scarica spesso proprio su collo e spalle
+
+### Il primo passo
+
+"La cervicale" non è una diagnosi, ma un punto di partenza. Capire da dove nasce il dolore è ciò che permette di scegliere il percorso giusto.
+
+Il Dott. Maico Battistello riceve a Marostica, Padova, Schio e Malo. [Prenota una visita](/contatti).`,
+  },
+  {
     slug: "male-al-ginocchio-artrosi",
     titolo: "Male al ginocchio: è davvero solo artrosi?",
     descrizione:
