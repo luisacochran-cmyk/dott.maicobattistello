@@ -4,6 +4,13 @@ import QuadrantCarousel from "@/components/quadrant-carousel"
 import Image from "next/image"
 import Link from "next/link"
 
+const paesiVicini: Record<string, string> = {
+  Marostica: "Bassano del Grappa, Nove, Breganze, Sandrigo, Rosà",
+  Schio: "Thiene, Santorso, Valdagno, Piovene Rocchette, Marano Vicentino",
+  Malo: "Monte di Malo, Isola Vicentina, Thiene, Villaverla, Castelgomberto",
+  Padova: "Abano Terme, Selvazzano Dentro, Albignasego, Rubano, Vigonza",
+}
+
 export const metadata = {
   title: "Osteopatia a Marostica, Schio, Malo e Padova | Dott. Maico Battistello",
   description:
@@ -94,10 +101,10 @@ export default function OsteopathyPage() {
                 Le sedi
               </p>
               <h2 className="text-[2rem] md:text-4xl font-semibold leading-tight tracking-tight text-slate-900 mb-3">
-                Dove riceve per l&apos;Osteopatia<span className="text-[#0066CC]">.</span>
+                Dove trovare un medico osteopata<span className="text-[#0066CC]">.</span>
               </h2>
               <p className="text-base md:text-lg text-slate-600">
-                Scopri le informazioni e i servizi disponibili nelle diverse sedi.
+                Il Dott. Battistello è medico chirurgo e osteopata e riceve in quattro sedi tra le province di Vicenza e Padova. Scegli la più vicina a te: in ogni pagina trovi indirizzo, trattamenti e come prenotare.
               </p>
             </div>
             <div>
@@ -107,10 +114,13 @@ export default function OsteopathyPage() {
                     key={location.href}
                     href={location.href}
                     aria-label={`Osteopatia a ${location.name}`}
-                    className="group flex min-h-24 items-center border-b border-[#D4DFE9] py-5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066CC] sm:min-h-28"
+                    className="group flex min-h-24 flex-col justify-center border-b border-[#D4DFE9] py-5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066CC] sm:min-h-28"
                   >
                     <span className="text-xl font-medium tracking-tight text-slate-800 transition-colors group-hover:text-[#0066CC] sm:text-2xl md:text-[1.7rem]">
                       {location.name}
+                    </span>
+                    <span className="mt-1.5 text-sm leading-snug text-slate-500">
+                      comoda anche da {paesiVicini[location.name]}
                     </span>
                   </Link>
                 ))}
