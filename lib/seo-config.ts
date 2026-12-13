@@ -45,29 +45,6 @@ export const cities: CityConfig[] = [
   },
 
   {
-    // Mantenuta temporaneamente: verificare eventuali utilizzi prima della rimozione
-    name: "Vicenza",
-    slug: "vicenza",
-    province: "VI",
-    coordinates: { lat: 45.5455, lng: 11.5353 },
-    nearbyTowns: [
-      "Creazzo",
-      "Altavilla Vicentina",
-      "Torri di Quartesolo",
-      "Costabissara",
-      "Dueville",
-      "Caldogno",
-      "Monticello Conte Otto",
-      "Arcugnano",
-      "Longare",
-      "Bolzano Vicentino",
-    ],
-    population: 111000,
-    description:
-      "Capoluogo della provincia di Vicenza e riferimento per l'area vicentina",
-  },
-
-  {
     name: "Schio",
     slug: "schio",
     province: "VI",

@@ -1,11 +1,11 @@
 {
-  "name": "Dr. Maico Battistello - Ozonoterapia e Osteopatia",
-  "short_name": "Dr. Battistello",
-  "description": "Specialista in Ozonoterapia, Osteopatia e Medicina Legale",
+  "name": "Dott. Maico Battistello - Ozonoterapia e Osteopatia",
+  "short_name": "Dott. Battistello",
+  "description": "Medico chirurgo: ozonoterapia, osteopatia e medicina legale",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#1e40af",
+  "theme_color": "#0066CC",
   "orientation": "portrait-primary",
   "scope": "/",
   "lang": "it",
@@ -25,13 +25,17 @@
       "purpose": "maskable any"
     }
   ],
-  "categories": ["medical", "health", "business"],
+  "categories": [
+    "medical",
+    "health",
+    "business"
+  ],
   "shortcuts": [
     {
       "name": "Prenota Appuntamento",
       "short_name": "Prenota",
-      "description": "Prenota un appuntamento con Dr. Battistello",
-      "url": "/contacts",
+      "description": "Prenota un appuntamento con il Dott. Battistello",
+      "url": "/contatti",
       "icons": [
         {
           "src": "/images/nuovologo.png",
@@ -43,7 +47,7 @@
       "name": "Ozonoterapia",
       "short_name": "Ozono",
       "description": "Informazioni sull'Ozonoterapia",
-      "url": "/ozone-therapy",
+      "url": "/ozonoterapia",
       "icons": [
         {
           "src": "/images/nuovologo.png",

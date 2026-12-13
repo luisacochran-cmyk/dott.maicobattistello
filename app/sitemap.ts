@@ -5,6 +5,9 @@ import { articoli } from "@/lib/articoli"
 // vengono aggiunti da soli. Per una nuova pagina, aggiungerla qui sotto.
 const base = "https://dottmaicobattistello.it"
 
+// Data dell'ultimo aggiornamento delle pagine: cambiarla quando si modificano i testi
+const ULTIMO_AGGIORNAMENTO = new Date("2026-11-30")
+
 const pagine: { percorso: string; priorita: number }[] = [
   { percorso: "/", priorita: 1.0 },
   { percorso: "/chi-sono", priorita: 0.9 },
@@ -36,11 +39,10 @@ const pagine: { percorso: string; priorita: number }[] = [
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const oggi = new Date()
   return [
     ...pagine.map(({ percorso, priorita }) => ({
       url: `${base}${percorso === "/" ? "" : percorso}`,
-      lastModified: oggi,
+      lastModified: ULTIMO_AGGIORNAMENTO,
       priority: priorita,
     })),
     ...articoli.map((a) => ({
