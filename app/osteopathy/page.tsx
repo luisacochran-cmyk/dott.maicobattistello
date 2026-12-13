@@ -4,13 +4,6 @@ import QuadrantCarousel from "@/components/quadrant-carousel"
 import Image from "next/image"
 import Link from "next/link"
 
-const paesiVicini: Record<string, string> = {
-  Marostica: "Bassano del Grappa, Nove, Breganze",
-  Schio: "Thiene, Santorso, Piovene Rocchette",
-  Malo: "Isola Vicentina, Villaverla, Monte di Malo",
-  Padova: "Abano Terme, Selvazzano Dentro, Albignasego",
-}
-
 export const metadata = {
   title: "Osteopatia a Marostica, Schio, Malo e Padova | Dott. Maico Battistello",
   description:
@@ -115,9 +108,6 @@ export default function OsteopathyPage() {
                   >
                     <span className="text-xl font-medium tracking-tight text-slate-800 transition-colors group-hover:text-[#0066CC] group-active:text-[#0066CC] sm:text-2xl md:text-[1.7rem]">
                       {location.name}
-                    </span>
-                    <span className="mt-1.5 text-sm leading-snug text-slate-500">
-                      comoda anche da {paesiVicini[location.name]}
                     </span>
                   </Link>
                 ))}

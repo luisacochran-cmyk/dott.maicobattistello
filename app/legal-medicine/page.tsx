@@ -13,13 +13,6 @@ export const metadata = {
   },
 }
 
-const paesiVicini: Record<string, string> = {
-  Marostica: "Bassano del Grappa, Nove, Breganze",
-  Schio: "Thiene, Santorso, Piovene Rocchette",
-  Malo: "Isola Vicentina, Villaverla, Monte di Malo",
-  Padova: "Abano Terme, Selvazzano Dentro, Albignasego",
-}
-
 const sedi = [
   { nome: "Marostica", href: "/medicina-legale-marostica" },
   { nome: "Schio", href: "/medicina-legale-schio" },
@@ -269,9 +262,6 @@ export default function LegalMedicinePage() {
                   >
                     <span className="text-xl font-medium tracking-tight text-slate-800 transition-colors group-hover:text-[#0066CC] group-active:text-[#0066CC] sm:text-2xl md:text-[1.7rem]">
                       {sede.nome}
-                    </span>
-                    <span className="mt-1.5 text-sm leading-snug text-slate-500">
-                      comoda anche da {paesiVicini[sede.nome]}
                     </span>
                   </Link>
                 ))}

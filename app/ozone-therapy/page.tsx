@@ -7,13 +7,6 @@ import type { ReactNode } from "react"
 import VideoPlayer from "@/components/video-player"
 import { VIDEO_GAET, VIDEO_PAET } from "@/lib/video"
 
-const paesiVicini: Record<string, string> = {
-  Marostica: "Bassano del Grappa, Nove, Breganze",
-  Schio: "Thiene, Santorso, Piovene Rocchette",
-  Malo: "Isola Vicentina, Villaverla, Monte di Malo",
-  Padova: "Abano Terme, Selvazzano Dentro, Albignasego",
-}
-
 export const metadata = {
   title: "Ozonoterapia a Marostica, Schio, Malo e Padova | Dott. Maico Battistello",
   description:
@@ -448,9 +441,6 @@ export default function OzoneTherapyPage() {
                 >
                   <span className="text-xl font-medium tracking-tight text-slate-800 transition-colors group-hover:text-[#0066CC] group-active:text-[#0066CC] sm:text-2xl md:text-[1.7rem]">
                     {location.name}
-                  </span>
-                  <span className="mt-1.5 text-sm leading-snug text-slate-500">
-                    comoda anche da {paesiVicini[location.name]}
                   </span>
                 </Link>
               ))}
