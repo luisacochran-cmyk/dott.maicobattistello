@@ -447,7 +447,7 @@ export default function OzoneTherapyPage() {
                   key={location.href}
                   href={location.href}
                   aria-label={`Ozonoterapia a ${location.name}`}
-                  className="group flex min-h-24 flex-col justify-center border-b border-[#D4DFE9] py-5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066CC] sm:min-h-28"
+                  className="group flex min-h-24 flex-col justify-start border-b border-[#D4DFE9] py-5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066CC] sm:min-h-28"
                 >
                   <span className="text-xl font-medium tracking-tight text-slate-800 transition-colors group-hover:text-[#0066CC] sm:text-2xl md:text-[1.7rem]">
                     {location.name}
