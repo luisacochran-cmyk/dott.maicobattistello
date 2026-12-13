@@ -13,11 +13,18 @@ export const metadata = {
   },
 }
 
+const paesiVicini: Record<string, string> = {
+  Marostica: "Bassano del Grappa, Nove, Breganze, Sandrigo, Rosà",
+  Schio: "Thiene, Santorso, Valdagno, Piovene Rocchette, Marano Vicentino",
+  Malo: "Monte di Malo, Isola Vicentina, Thiene, Villaverla, Castelgomberto",
+  Padova: "Abano Terme, Selvazzano Dentro, Albignasego, Rubano, Vigonza",
+}
+
 const sedi = [
-  { nome: "Padova", href: "/medicina-legale-padova" },
   { nome: "Marostica", href: "/medicina-legale-marostica" },
   { nome: "Schio", href: "/medicina-legale-schio" },
   { nome: "Malo", href: "/medicina-legale-malo" },
+  { nome: "Padova", href: "/medicina-legale-padova" },
 ]
 
 /* Elenco con pallini blu, come nel resto del sito */
@@ -248,10 +255,10 @@ export default function LegalMedicinePage() {
             <div className="mb-8">
               <p className={etichetta}>Le sedi</p>
               <h2 className={`${titoloH2} mb-3`}>
-                Consulenze di Medicina Legale nelle principali città<span className="text-[#0066CC]">.</span>
+                Dove fare una consulenza medico legale<span className="text-[#0066CC]">.</span>
               </h2>
               <p className="text-base md:text-lg text-slate-600">
-                Scopri le informazioni e i servizi disponibili nelle diverse sedi.
+                Il Dott. Battistello riceve per consulenze medico legali in quattro sedi tra le province di Vicenza e Padova. Scegli la più vicina a te: in ogni pagina trovi indirizzo, servizi e come prenotare.
               </p>
             </div>
             <div>
@@ -261,10 +268,13 @@ export default function LegalMedicinePage() {
                     key={sede.href}
                     href={sede.href}
                     aria-label={`Medicina Legale a ${sede.nome}`}
-                    className="group flex min-h-24 items-center border-b border-[#D4DFE9] py-5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066CC] sm:min-h-28"
+                    className="group flex min-h-24 flex-col justify-start border-b border-[#D4DFE9] py-5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066CC] sm:min-h-28"
                   >
-                    <span className="text-xl font-medium tracking-tight text-slate-800 transition-colors group-hover:text-[#0066CC] sm:text-2xl md:text-[1.7rem]">
+                    <span className="text-xl font-medium tracking-tight text-slate-800 transition-colors group-hover:text-[#0066CC] group-active:text-[#0066CC] sm:text-2xl md:text-[1.7rem]">
                       {sede.nome}
+                    </span>
+                    <span className="mt-1.5 text-sm leading-snug text-slate-500">
+                      comoda anche da {paesiVicini[sede.nome]}
                     </span>
                   </Link>
                 ))}
