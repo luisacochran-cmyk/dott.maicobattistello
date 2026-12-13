@@ -5,10 +5,10 @@ import Image from "next/image"
 import Link from "next/link"
 
 const paesiVicini: Record<string, string> = {
-  Marostica: "Bassano del Grappa, Nove, Breganze, Sandrigo, Rosà",
-  Schio: "Thiene, Santorso, Valdagno, Piovene Rocchette, Marano Vicentino",
-  Malo: "Monte di Malo, Isola Vicentina, Thiene, Villaverla, Castelgomberto",
-  Padova: "Abano Terme, Selvazzano Dentro, Albignasego, Rubano, Vigonza",
+  Marostica: "Bassano del Grappa, Nove, Breganze",
+  Schio: "Thiene, Santorso, Piovene Rocchette",
+  Malo: "Isola Vicentina, Villaverla, Monte di Malo",
+  Padova: "Abano Terme, Selvazzano Dentro, Albignasego",
 }
 
 export const metadata = {
@@ -103,9 +103,6 @@ export default function OsteopathyPage() {
               <h2 className="text-[2rem] md:text-4xl font-semibold leading-tight tracking-tight text-slate-900 mb-3">
                 Dove trovare un medico osteopata<span className="text-[#0066CC]">.</span>
               </h2>
-              <p className="text-base md:text-lg text-slate-600">
-                Il Dott. Battistello è medico chirurgo e osteopata e riceve in quattro sedi tra le province di Vicenza e Padova. Scegli la più vicina a te: in ogni pagina trovi indirizzo, trattamenti e come prenotare.
-              </p>
             </div>
             <div>
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 md:gap-x-9">

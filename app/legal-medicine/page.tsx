@@ -14,10 +14,10 @@ export const metadata = {
 }
 
 const paesiVicini: Record<string, string> = {
-  Marostica: "Bassano del Grappa, Nove, Breganze, Sandrigo, Rosà",
-  Schio: "Thiene, Santorso, Valdagno, Piovene Rocchette, Marano Vicentino",
-  Malo: "Monte di Malo, Isola Vicentina, Thiene, Villaverla, Castelgomberto",
-  Padova: "Abano Terme, Selvazzano Dentro, Albignasego, Rubano, Vigonza",
+  Marostica: "Bassano del Grappa, Nove, Breganze",
+  Schio: "Thiene, Santorso, Piovene Rocchette",
+  Malo: "Isola Vicentina, Villaverla, Monte di Malo",
+  Padova: "Abano Terme, Selvazzano Dentro, Albignasego",
 }
 
 const sedi = [
@@ -257,9 +257,6 @@ export default function LegalMedicinePage() {
               <h2 className={`${titoloH2} mb-3`}>
                 Dove fare una consulenza medico legale<span className="text-[#0066CC]">.</span>
               </h2>
-              <p className="text-base md:text-lg text-slate-600">
-                Il Dott. Battistello riceve per consulenze medico legali in quattro sedi tra le province di Vicenza e Padova. Scegli la più vicina a te: in ogni pagina trovi indirizzo, servizi e come prenotare.
-              </p>
             </div>
             <div>
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 md:gap-x-9">
