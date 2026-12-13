@@ -40,7 +40,7 @@ export default function Breadcrumb({
               const isLast = index === items.length - 2
 
               return (
-                <li key={`${item.href}-${index}`} className="flex items-center">
+                <li key={index} className="flex items-center">
                   <ChevronRight
                     className="mx-2 h-4 w-4 text-[#9AB2C9] md:mx-3"
                     aria-hidden="true"
