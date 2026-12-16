@@ -42,7 +42,7 @@ export default function LocationList() {
     },
     {
       id: "schio",
-      city: "Santorso – Schio (VI)",
+      city: "Santorso (VI)",
       name: "IRIS Centro Medico",
       address: "Via Europa 41",
       services:
