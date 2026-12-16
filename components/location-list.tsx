@@ -6,10 +6,10 @@ export default function LocationList() {
       id: "padova",
       city: "Padova (PD)",
       name: "Clinica Cittàgiardino",
-      address: "Via F. Piccolo 6",
+      address: "Via F. Piccoli 6",
       services: "Ozonoterapia · Osteopatia · Percorso integrato · Medicina legale",
       mapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=Via+F+Piccolo+6+Padova",
+        "https://www.google.com/maps/search/?api=1&query=Via+Francesco+Piccoli+6+35123+Padova",
     },
     {
       id: "padova-medicina-amica",

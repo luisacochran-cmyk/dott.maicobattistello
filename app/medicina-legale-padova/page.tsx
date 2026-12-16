@@ -67,7 +67,7 @@ export default function MedicinaLegalePadovaPage() {
           riceve su appuntamento, in genere il martedì.
         </p>
         <p>
-          <strong>Clinica Cittàgiardino, Via F. Piccolo 6, Padova.</strong>{" "}
+          <strong>Clinica Cittàgiardino, Via F. Piccoli 6, Padova.</strong>{" "}
           Qui il dottore è di norma il martedì pomeriggio, soprattutto per
           ozonoterapia e osteopatia, ma può ricevere anche per consulenze
           medico-legali.
@@ -129,7 +129,7 @@ export default function MedicinaLegalePadovaPage() {
           {
             domanda: "In quale clinica riceve il medico legale a Padova?",
             risposta:
-              "Prevalentemente alla Clinica Medicina Amica, in Via Boccaccio 104/C. Su richiesta anche alla Clinica Cittàgiardino, in Via F. Piccolo 6. La sede viene confermata al momento della prenotazione.",
+              "Prevalentemente alla Clinica Medicina Amica, in Via Boccaccio 104/C. Su richiesta anche alla Clinica Cittàgiardino, in Via F. Piccoli 6. La sede viene confermata al momento della prenotazione.",
           },
           {
             domanda: "Cos'è il parere preventivo?",

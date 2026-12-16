@@ -56,7 +56,7 @@ export default function OzonoterapiaPadovaPage() {
           </p>
           <p>
             Lo studio si trova alla{" "}
-            <strong>Clinica Cittàgiardino, in Via F. Piccolo 6</strong>, dove
+            <strong>Clinica Cittàgiardino, in Via F. Piccoli 6</strong>, dove
             vengono eseguite le <strong>infiltrazioni di ossigeno-ozono</strong>, la{" "}
             <strong>grande autoemoterapia (GAET)</strong> e la{" "}
             <strong>piccola autoemoterapia (PAET)</strong>.
