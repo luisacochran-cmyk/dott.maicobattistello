@@ -39,7 +39,7 @@ export default function MedicinaLegaleSchioPage() {
         <>
           <p>
             Alle porte di Schio il Dott. Maico Battistello, specialista in
-            Medicina Legale, riceve a IRIS Centro Medico di Santorso, punto di
+            Medicina Legale, riceve al Centro Medico Medicalis di Santorso, punto di
             riferimento per chi vive nell&apos;Alto Vicentino.
           </p>
           <p>
@@ -60,7 +60,7 @@ export default function MedicinaLegaleSchioPage() {
     >
       <LandingRiquadro etichetta="La sede" titolo="Dove riceve a Schio">
         <p>
-          <strong>IRIS Centro Medico, Via Europa 41, Santorso (VI).</strong>
+          <strong>Centro Medico Medicalis, Via Europa 41, Santorso (VI).</strong>
         </p>
         <p>
           Di norma il dottore è a Santorso il <strong>mercoledì</strong>,
@@ -106,7 +106,7 @@ export default function MedicinaLegaleSchioPage() {
 
       <LandingSezione etichetta="Nella stessa sede" titolo="Ozonoterapia e osteopatia a Schio">
         <p>
-          A IRIS Centro Medico il dottore si occupa anche, e soprattutto, di
+          Al Medicalis di Santorso il dottore si occupa anche, e soprattutto, di
           ossigeno-ozonoterapia e trattamento osteopatico per il dolore
           muscolare e articolare. Trovi tutte le informazioni nella pagina{" "}
           <Link href="/ozono-osteo-schio" className={stileLink}>
@@ -122,7 +122,7 @@ export default function MedicinaLegaleSchioPage() {
           {
             domanda: "Dove riceve il medico legale a Schio?",
             risposta:
-              "Il Dott. Maico Battistello riceve a IRIS Centro Medico, in Via Europa 41 a Santorso, alle porte di Schio.",
+              "Il Dott. Maico Battistello riceve al Centro Medico Medicalis, in Via Europa 41 a Santorso, alle porte di Schio.",
           },
           {
             domanda: "In quale giorno è a Schio?",

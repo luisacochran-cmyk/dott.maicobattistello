@@ -43,12 +43,12 @@ export default function LocationList() {
     {
       id: "schio",
       city: "Santorso (VI)",
-      name: "IRIS Centro Medico",
+      name: "Centro Medico Medicalis",
       address: "Via Europa 41",
       services:
         "Ozonoterapia · Osteopatia · Percorso integrato · Medicina legale",
       mapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=IRIS+Centro+Medico+Via+Europa+41+Santorso+VI",
+        "https://www.google.com/maps/search/?api=1&query=Via+Europa+41+36014+Santorso+VI",
     },
   ]
 

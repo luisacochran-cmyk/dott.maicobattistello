@@ -45,7 +45,7 @@ export default function OzonoOsteoSchioPage() {
       intro={
         <>
           <p>
-            Alle porte di <strong>Schio</strong>, a IRIS Centro Medico di
+            Alle porte di <strong>Schio</strong>, al Centro Medico Medicalis di
             Santorso, il Dott. Maico Battistello integra
             ossigeno-ozonoterapia e osteopatia in un percorso personalizzato
             dedicato a disturbi muscolo-scheletrici, dolore cronico e
@@ -81,7 +81,7 @@ export default function OzonoOsteoSchioPage() {
         titolo="Ozonoterapia e Osteopatia a Schio e nell'Alto Vicentino"
       >
         <p>
-          La sede di <strong>IRIS Centro Medico</strong>, in Via Europa 41 a
+          La sede del <strong>Centro Medico Medicalis</strong>, in Via Europa 41 a
           Santorso, è alle porte di <strong>Schio</strong> ed è comoda anche
           per chi vive a{" "}
           <strong>Thiene, Piovene Rocchette, Torrebelvicino e Marano Vicentino</strong>
