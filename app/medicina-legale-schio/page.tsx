@@ -65,7 +65,7 @@ export default function MedicinaLegaleSchioPage() {
         <p>
           Di norma il dottore è a Santorso il <strong>mercoledì pomeriggio</strong>,
           su appuntamento. Gli orari vengono concordati al momento della
-          prenotazione. È disponibile il parcheggio presso il centro medico.
+          prenotazione.
         </p>
       </LandingRiquadro>
 
@@ -138,10 +138,6 @@ export default function MedicinaLegaleSchioPage() {
             domanda: "Quali documenti conviene conservare dopo un infortunio?",
             risposta:
               "Il verbale di pronto soccorso, i certificati medici, i referti degli esami, la documentazione di eventuali terapie o fisioterapia e ogni comunicazione con il datore di lavoro o con l'assicurazione.",
-          },
-          {
-            domanda: "C'è parcheggio?",
-            risposta: "Sì, è disponibile il parcheggio presso il centro medico.",
           },
         ]}
       />
