@@ -100,7 +100,6 @@ dott.maicobattistello/
 │   ├── sitemap.xml               # Sitemap XML per i motori di ricerca
 │   ├── robots.txt                # Istruzioni per i crawler
 │   ├── manifest.json             # Web App Manifest (PWA)
-│   ├── local-business.json       # Structured data LocalBusiness
 │   └── browserconfig.xml         # Configurazione per browser Microsoft
 │
 ├── styles/

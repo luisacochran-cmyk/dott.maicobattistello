@@ -42,13 +42,13 @@ export default function LocationList() {
     },
     {
       id: "schio",
-      city: "Schio (VI)",
-      name: "Centro Medico MET",
-      address: "Via L. Muratori 1/A",
+      city: "Santorso – Schio (VI)",
+      name: "IRIS Centro Medico",
+      address: "Via Europa 41",
       services:
         "Ozonoterapia · Osteopatia · Percorso integrato · Medicina legale",
       mapsUrl:
-        "https://www.google.com/maps/search/?api=1&query=Via+L+Muratori+1+A+Schio+VI",
+        "https://www.google.com/maps/search/?api=1&query=IRIS+Centro+Medico+Via+Europa+41+Santorso+VI",
     },
   ]
 

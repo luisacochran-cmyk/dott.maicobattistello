@@ -358,7 +358,9 @@ export function generateLocalSEO(
       ...(!isMedicinaLegalePadova ? {
         address: {
           "@type": "PostalAddress",
-          addressLocality: city.name,
+          ...(city.slug === "schio"
+            ? { streetAddress: "Via Europa 41", addressLocality: "Santorso" }
+            : { addressLocality: city.name }),
           addressRegion: "Veneto",
           addressCountry: "IT",
           postalCode:
@@ -369,7 +371,7 @@ export function generateLocalSEO(
                 : city.slug === "malo"
                   ? "36034"
                   : city.slug === "schio"
-                    ? "36015"
+                    ? "36014"
                     : "",
         },
 

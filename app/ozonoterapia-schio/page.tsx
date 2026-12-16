@@ -45,7 +45,8 @@ export default function OzonoterapiaSchioPage() {
       intro={
         <>
           <p>
-            A <strong>Schio</strong> il Dott. Maico Battistello svolge con
+            Alle porte di <strong>Schio</strong>, a IRIS Centro Medico di
+            Santorso, il Dott. Maico Battistello svolge con
             particolare continuità l&apos;attività di{" "}
             <strong>ossigeno-ozonoterapia</strong>, sia con trattamenti locali
             sia con le metodiche sistemiche di{" "}
@@ -80,13 +81,11 @@ export default function OzonoterapiaSchioPage() {
         titolo="Un riferimento per Schio e l'Alto Vicentino"
       >
         <p>
-          Lo studio di <strong>Schio</strong> è un riferimento anche per chi
-          proviene da{" "}
-          <strong>
-            Santorso, Thiene, Piovene Rocchette, Torrebelvicino e Marano
-            Vicentino
-          </strong>
-          , oltre che dagli altri comuni dell&apos;Alto Vicentino.
+          La sede di <strong>IRIS Centro Medico</strong>, in Via Europa 41 a
+          Santorso, è alle porte di <strong>Schio</strong> ed è comoda anche
+          per chi vive a{" "}
+          <strong>Thiene, Piovene Rocchette, Torrebelvicino e Marano Vicentino</strong>
+          , oltre che negli altri comuni dell&apos;Alto Vicentino.
         </p>
       </LandingSezione>
 

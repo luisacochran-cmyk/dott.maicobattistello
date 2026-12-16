@@ -38,9 +38,9 @@ export default function MedicinaLegaleSchioPage() {
       intro={
         <>
           <p>
-            A Schio il Dott. Maico Battistello, specialista in Medicina Legale,
-            riceve presso il Centro Medico MET, punto di riferimento per chi
-            vive nell&apos;Alto Vicentino.
+            Alle porte di Schio il Dott. Maico Battistello, specialista in
+            Medicina Legale, riceve a IRIS Centro Medico di Santorso, punto di
+            riferimento per chi vive nell&apos;Alto Vicentino.
           </p>
           <p>
             Si rivolgono a lui privati, studi legali e agenzie assicurative
@@ -60,10 +60,10 @@ export default function MedicinaLegaleSchioPage() {
     >
       <LandingRiquadro etichetta="La sede" titolo="Dove riceve a Schio">
         <p>
-          <strong>Centro Medico MET, Via L. Muratori 1/A, Schio (VI).</strong>
+          <strong>IRIS Centro Medico, Via Europa 41, Santorso (VI).</strong>
         </p>
         <p>
-          Di norma il dottore è a Schio il <strong>mercoledì pomeriggio</strong>,
+          Di norma il dottore è a Santorso il <strong>mercoledì pomeriggio</strong>,
           su appuntamento. Gli orari vengono concordati al momento della
           prenotazione. È disponibile il parcheggio presso il centro medico.
         </p>
@@ -106,7 +106,7 @@ export default function MedicinaLegaleSchioPage() {
 
       <LandingSezione etichetta="Nella stessa sede" titolo="Ozonoterapia e osteopatia a Schio">
         <p>
-          Al Centro Medico MET il dottore si occupa anche, e soprattutto, di
+          A IRIS Centro Medico il dottore si occupa anche, e soprattutto, di
           ossigeno-ozonoterapia e trattamento osteopatico per il dolore
           muscolare e articolare. Trovi tutte le informazioni nella pagina{" "}
           <Link href="/ozono-osteo-schio" className={stileLink}>
@@ -122,7 +122,7 @@ export default function MedicinaLegaleSchioPage() {
           {
             domanda: "Dove riceve il medico legale a Schio?",
             risposta:
-              "Il Dott. Maico Battistello riceve al Centro Medico MET, in Via L. Muratori 1/A a Schio.",
+              "Il Dott. Maico Battistello riceve a IRIS Centro Medico, in Via Europa 41 a Santorso, alle porte di Schio.",
           },
           {
             domanda: "In quale giorno è a Schio?",

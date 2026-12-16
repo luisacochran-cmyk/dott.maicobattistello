@@ -56,7 +56,8 @@ export default function OsteopatiaSchioPage() {
             possono influire sull&apos;equilibrio e sulla mobilità del corpo.
           </p>
           <p>
-            A <strong>Schio</strong>, il Dott. Maico Battistello offre{" "}
+            Alle porte di <strong>Schio</strong>, a IRIS Centro Medico di
+            Santorso, il Dott. Maico Battistello offre{" "}
             <strong>trattamenti osteopatici personalizzati</strong> rivolti a
             persone di ogni età, con un approccio orientato alla ricerca delle
             cause funzionali che possono contribuire a dolore, rigidità e
@@ -106,13 +107,11 @@ export default function OsteopatiaSchioPage() {
         titolo="Osteopatia a Schio e nell'Alto Vicentino"
       >
         <p>
-          Lo studio di <strong>Schio</strong> è un riferimento anche per chi
-          proviene da{" "}
-          <strong>
-            Santorso, Thiene, Piovene Rocchette, Torrebelvicino e Marano
-            Vicentino
-          </strong>
-          , oltre che dagli altri comuni dell&apos;Alto Vicentino.
+          La sede di <strong>IRIS Centro Medico</strong>, in Via Europa 41 a
+          Santorso, è alle porte di <strong>Schio</strong> ed è comoda anche
+          per chi vive a{" "}
+          <strong>Thiene, Piovene Rocchette, Torrebelvicino e Marano Vicentino</strong>
+          , oltre che negli altri comuni dell&apos;Alto Vicentino.
         </p>
       </LandingSezione>
 
