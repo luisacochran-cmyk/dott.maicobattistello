@@ -63,7 +63,7 @@ export default function MedicinaLegaleSchioPage() {
           <strong>IRIS Centro Medico, Via Europa 41, Santorso (VI).</strong>
         </p>
         <p>
-          Di norma il dottore è a Santorso il <strong>mercoledì pomeriggio</strong>,
+          Di norma il dottore è a Santorso il <strong>mercoledì</strong>,
           su appuntamento. Gli orari vengono concordati al momento della
           prenotazione.
         </p>
@@ -127,7 +127,7 @@ export default function MedicinaLegaleSchioPage() {
           {
             domanda: "In quale giorno è a Schio?",
             risposta:
-              "Di norma il mercoledì pomeriggio, su appuntamento. Se ti serve un altro giorno, puoi essere visitato nelle sedi di Malo, Marostica o Padova.",
+              "Di norma il mercoledì, su appuntamento. Se ti serve un altro giorno, puoi essere visitato nelle sedi di Malo, Marostica o Padova.",
           },
           {
             domanda: "Ho avuto un infortunio sul lavoro: ha senso una valutazione medico-legale?",
