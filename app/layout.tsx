@@ -17,7 +17,7 @@ const titoloSito =
 const descrizioneSito =
   "Dott. Maico Battistello, medico chirurgo specialista in Medicina Legale: ozonoterapia e osteopatia in un unico percorso integrato a Marostica, Schio, Malo e Padova."
 const immagineSito =
-  "https://dottmaicobattistello.it/images/Ritratto%20del%20medico%20in%20clinica.png"
+  "https://dottmaicobattistello.it/images/og-dott-battistello.jpg"
 
 // Valori di riserva per tutto il sito.
 // Ogni pagina dichiara il proprio titolo e il proprio indirizzo (canonical):

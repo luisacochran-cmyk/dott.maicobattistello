@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     url: seoData.canonical,
     images: [
       {
-        url: "https://dottmaicobattistello.it/images/Ritratto%20del%20medico%20in%20clinica.png",
+        url: "https://dottmaicobattistello.it/images/og-dott-battistello.jpg",
         alt: "Dott. Maico Battistello - Ozonoterapia a Padova",
       },
     ],

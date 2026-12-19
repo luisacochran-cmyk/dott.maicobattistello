@@ -353,7 +353,7 @@ export function generateLocalSEO(
       // A Padova per medicina legale descriviamo il professionista, non una sede autonoma.
       "@type": isMedicinaLegalePadova ? "Physician" : ["MedicalBusiness", "LocalBusiness"],
       name: "Dott. Maico Battistello",
-      image: "https://dottmaicobattistello.it/images/Ritratto%20del%20medico%20in%20clinica.png",
+      image: "https://dottmaicobattistello.it/images/og-dott-battistello.jpg",
       description:
         `${serviceLabel} a ${city.name} con il Dott. Maico Battistello`,
 

@@ -3,6 +3,7 @@ import Breadcrumb from "@/components/breadcrumb"
 import ContactForm from "@/components/contact-form"
 import WordCarousel from "@/components/word-carousel"
 import type { Metadata } from "next"
+import Image from "next/image"
 
 export const metadata: Metadata = {
   title: "Chi Sono - Dott. Maico Battistello | Medico Specialista",
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
       "Dott. Maico Battistello, Medico Legale, Osteopata e Ozonoterapeuta.",
     images: [
       {
-        url: "https://dottmaicobattistello.it/images/Ritratto%20del%20medico%20in%20clinica.png",
+        url: "https://dottmaicobattistello.it/images/og-dott-battistello.jpg",
         width: 800,
         height: 600,
         alt: "Dott. Maico Battistello - Medico Legale, Osteopata e Ozonoterapeuta",
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
     description:
       "Dott. Maico Battistello, Medico Legale, Osteopata e Ozonoterapeuta.",
     images: [
-      "https://dottmaicobattistello.it/images/Ritratto%20del%20medico%20in%20clinica.png",
+      "https://dottmaicobattistello.it/images/og-dott-battistello.jpg",
     ],
   },
   alternates: {
@@ -44,7 +45,7 @@ export default function ChiSonoPage() {
     jobTitle: "Medico Chirurgo",
     description: "Medico Legale, Osteopata e Ozonoterapeuta",
     image:
-      "https://dottmaicobattistello.it/images/Ritratto%20del%20medico%20in%20clinica.png",
+      "https://dottmaicobattistello.it/images/og-dott-battistello.jpg",
     url: "https://dottmaicobattistello.it/chi-sono",
     sameAs: ["https://dottmaicobattistello.it"],
     alumniOf: [
@@ -86,10 +87,14 @@ export default function ChiSonoPage() {
           <div className="grid grid-cols-1 md:grid-cols-[430px_1fr] gap-10 lg:gap-14 items-start">
             <div>
               <div className="w-full max-w-[430px] mx-auto md:mx-0">
-                <img
-                  src="/images/Ritratto%20del%20medico%20in%20clinica.png"
+                <Image
+                  src="/images/ritratto-dott-battistello.jpg"
                   alt="Dott. Maico Battistello - Medico Legale, Osteopata e Ozonoterapeuta"
-                 className="w-full h-[600px] object-cover object-top rounded-xl shadow-sm"
+                  width={430}
+                  height={600}
+                  priority
+                  sizes="(max-width: 768px) 100vw, 430px"
+                  className="w-full h-[600px] object-cover object-top rounded-xl shadow-sm"
                 />
               </div>
             </div>
