@@ -45,6 +45,7 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
     privacyConsent: false,
   })
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [trappola, setTrappola] = useState("")
   const [checkboxError, setCheckboxError] = useState(false)
   const [formErrors, setFormErrors] = useState<{
     firstName?: string
@@ -195,6 +196,7 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
           email: formData.email,
           phone: formData.phone,
           reason: formData.reason,
+          website: trappola,
         }),
       })
 
@@ -229,7 +231,9 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
 
       setSubmitStatus({
         success: false,
-        message: error instanceof Error ? error.message : "Invio del messaggio fallito. Per favore riprova più tardi.",
+        message: error instanceof Error && error.message.includes("348")
+            ? error.message
+            : "Non è stato possibile inviare il messaggio. Chiama o scrivi su WhatsApp al 348 738 3372.",
       })
     } finally {
       setIsSubmitting(false)
@@ -355,6 +359,18 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className={`space-y-5 ${animateError ? "animate-shake" : ""}`}>
+                  <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+                    <label htmlFor="website">Lascia vuoto questo campo</label>
+                    <input
+                      id="website"
+                      name="website"
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={trappola}
+                      onChange={(e) => setTrappola(e.target.value)}
+                    />
+                  </div>
                   <h3 className="text-xl md:text-2xl font-semibold tracking-tight text-slate-900">
                     Scrivi al Dott. Battistello
                   </h3>

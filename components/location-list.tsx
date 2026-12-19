@@ -4,6 +4,7 @@ export default function LocationList() {
   const locations = [
     {
       id: "padova",
+      giorni: "Martedì pomeriggio, su appuntamento",
       city: "Padova (PD)",
       name: "Clinica Cittàgiardino",
       address: "Via F. Piccoli 6",
@@ -13,6 +14,7 @@ export default function LocationList() {
     },
     {
       id: "padova-medicina-amica",
+      giorni: "Su appuntamento",
       city: "Padova (PD)",
       name: "Clinica Medicina Amica",
       address: "Via Boccaccio 104/C",
@@ -22,8 +24,9 @@ export default function LocationList() {
     },
     {
       id: "marostica",
+      giorni: "Lunedì e giovedì, su appuntamento",
       city: "Marostica (VI)",
-      name: "",
+      name: "Ambulatorio medico (1° piano, sopra i negozi)",
       address: "Via Ragazzoni 36",
       services:
         "Ozonoterapia · Osteopatia · Percorso integrato · Medicina legale",
@@ -32,6 +35,7 @@ export default function LocationList() {
     },
     {
       id: "malo",
+      giorni: "Mercoledì mattina e venerdì, su appuntamento",
       city: "Monte di Malo (VI)",
       name: "Centro Medico Medicalis",
       address: "Via Sile 40",
@@ -42,6 +46,7 @@ export default function LocationList() {
     },
     {
       id: "schio",
+      giorni: "Mercoledì, su appuntamento",
       city: "Santorso (VI)",
       name: "Centro Medico Medicalis",
       address: "Via Europa 41",
@@ -98,6 +103,8 @@ export default function LocationList() {
                   />
                   <span>{location.address}</span>
                 </a>
+
+                <p className="text-slate-700">{location.giorni}</p>
 
                 <p className="text-sm leading-relaxed text-slate-600">
                   {location.services}

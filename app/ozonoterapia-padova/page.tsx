@@ -8,6 +8,7 @@ import {
   LandingVideo,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 import { VIDEO_GAET, VIDEO_PAET } from "@/lib/video"
 
 const city = cities.find((c) => c.slug === "padova")!
@@ -55,9 +56,7 @@ export default function OzonoterapiaPadovaPage() {
             articolazioni.
           </p>
           <p>
-            Lo studio si trova alla{" "}
-            <strong>Clinica Cittàgiardino, in Via F. Piccoli 6</strong>, dove
-            vengono eseguite le <strong>infiltrazioni di ossigeno-ozono</strong>, la{" "}
+            Alla <strong>Clinica Cittàgiardino</strong> vengono eseguite le <strong>infiltrazioni di ossigeno-ozono</strong>, la{" "}
             <strong>grande autoemoterapia (GAET)</strong> e la{" "}
             <strong>piccola autoemoterapia (PAET)</strong>.
           </p>
@@ -88,11 +87,10 @@ export default function OzonoterapiaPadovaPage() {
         priceRange: "€€",
         paymentAccepted: ["Cash", "Credit Card"],
         currenciesAccepted: "EUR",
-        openingHours: ["Mo-Fr 09:00-18:00"],
-        email: "info@dottmaicobattistello.it",
-        hasMap: "https://maps.google.com/?q=Padova+ozonoterapia",
       }}
     >
+      <SedeRiquadro citta="padova" />
+
       <LandingSezione
         etichetta="Valutazione personalizzata"
         titolo="Quando può essere indicata l'ozonoterapia a Padova"

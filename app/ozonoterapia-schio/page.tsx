@@ -6,6 +6,7 @@ import {
   LandingVideo,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 import { VIDEO_GAET, VIDEO_PAET } from "@/lib/video"
 
 const city = cities.find((c) => c.slug === "schio")!
@@ -76,14 +77,15 @@ export default function OzonoterapiaSchioPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <SedeRiquadro citta="schio" />
+
       <LandingSezione
         etichetta="Area geografica"
         titolo="Un riferimento per Schio e l'Alto Vicentino"
       >
         <p>
-          La sede del <strong>Centro Medico Medicalis</strong>, in Via Europa 41 a
-          Santorso, è alle porte di <strong>Schio</strong> ed è comoda anche
-          per chi vive a{" "}
+          La sede di Santorso, alle porte di <strong>Schio</strong>, è comoda
+          anche per chi vive a{" "}
           <strong>Thiene, Piovene Rocchette, Torrebelvicino e Marano Vicentino</strong>
           , oltre che negli altri comuni dell&apos;Alto Vicentino.
         </p>

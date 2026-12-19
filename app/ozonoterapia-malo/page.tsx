@@ -6,6 +6,7 @@ import {
   LandingVideo,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 import { VIDEO_GAET, VIDEO_PAET } from "@/lib/video"
 
 const city = cities.find((c) => c.slug === "malo")!
@@ -81,6 +82,8 @@ export default function OzonoterapiaMaloPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <SedeRiquadro citta="malo" />
+
       <LandingSezione
         etichetta="Area geografica"
         titolo="Un riferimento per Malo e l'Alto Vicentino"

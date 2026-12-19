@@ -7,6 +7,7 @@ import {
   LandingNota,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 
 const city = cities.find((c) => c.slug === "padova")!
 const service = services.find((s) => s.slug === "ozono-osteo")!
@@ -70,6 +71,8 @@ export default function OzonoOsteoPadovaPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <SedeRiquadro citta="padova" />
+
       <LandingSezione
         etichetta="Area geografica"
         titolo="Ozonoterapia e Osteopatia a Padova e nell'area padovana"

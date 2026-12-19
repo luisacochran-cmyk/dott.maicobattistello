@@ -4,7 +4,5 @@ Allow: /
 # Sitemap
 Sitemap: https://dottmaicobattistello.it/sitemap.xml
 
-# Disallow admin and private areas
+# Aree private
 Disallow: /api/
-Disallow: /_next/
-Disallow: /admin/

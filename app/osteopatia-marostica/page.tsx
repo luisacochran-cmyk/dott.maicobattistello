@@ -7,6 +7,7 @@ import {
   LandingNota,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 
 const city = cities.find((c) => c.slug === "marostica")!
 const service = services.find((s) => s.slug === "osteopatia")!
@@ -80,6 +81,8 @@ export default function OsteopatiaMarosticaPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <SedeRiquadro citta="marostica" />
+
       <LandingSezione
         etichetta="Quando rivolgersi"
         titolo={`Quando rivolgersi a un osteopata a ${city.name}`}

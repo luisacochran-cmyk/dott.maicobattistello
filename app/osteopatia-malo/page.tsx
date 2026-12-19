@@ -7,6 +7,7 @@ import {
   LandingNota,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 
 const city = cities.find((c) => c.slug === "malo")!
 const service = services.find((s) => s.slug === "osteopatia")!
@@ -48,8 +49,8 @@ export default function OsteopatiaMaloPage() {
             Nell&apos;area di <strong>Malo</strong> il Dott. Maico Battistello,{" "}
             <strong>medico osteopata</strong> (medico chirurgo e osteopata),
             riceve presso il{" "}
-            <strong>Centro Medico Medicalis</strong>, in Via Sile 40 a Monte
-            di Malo, a pochi minuti dal centro di Malo.
+            <strong>Centro Medico Medicalis</strong> di Monte di Malo, a pochi
+            minuti dal centro di Malo.
           </p>
           <p>
             Qui esegue <strong>trattamenti osteopatici e manipolativi</strong>{" "}
@@ -75,6 +76,8 @@ export default function OsteopatiaMaloPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <SedeRiquadro citta="malo" />
+
       <LandingSezione
         etichetta="Quando rivolgersi"
         titolo={`Quando rivolgersi a un osteopata a ${city.name}`}
@@ -104,8 +107,7 @@ export default function OsteopatiaMaloPage() {
         <p>
           La sede di Monte di Malo è comoda per chi vive a{" "}
           <strong>Malo, Isola Vicentina, Marano Vicentino, Thiene e Villaverla</strong>,
-          oltre che negli altri comuni dell&apos;Alto Vicentino. È disponibile
-          il parcheggio presso il centro medico.
+          oltre che negli altri comuni dell&apos;Alto Vicentino.
         </p>
       </LandingSezione>
 

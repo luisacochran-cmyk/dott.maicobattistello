@@ -6,6 +6,7 @@ import {
   LandingVideo,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 import { VIDEO_GAET, VIDEO_PAET } from "@/lib/video"
 
 const city = cities.find((c) => c.slug === "marostica")!
@@ -71,6 +72,8 @@ export default function OzonoterapiaMarosticaPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <SedeRiquadro citta="marostica" />
+
       <LandingSezione
         etichetta="Area geografica"
         titolo="Un riferimento per Marostica e l'area pedemontana"

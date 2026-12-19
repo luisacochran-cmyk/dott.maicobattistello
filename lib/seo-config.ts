@@ -1,3 +1,5 @@
+import { sedi } from "@/lib/sedi"
+
 export interface CityConfig {
   name: string
   slug: string
@@ -76,12 +78,10 @@ export const cities: CityConfig[] = [
       "Isola Vicentina",
       "Marano Vicentino",
       "Thiene",
-      "Schio",
       "Villaverla",
       "San Vito di Leguzzano",
       "Castelgomberto",
       "Cornedo Vicentino",
-      "Santorso",
     ],
     population: 14000,
     description:
@@ -298,6 +298,8 @@ export function generateLocalSEO(
     service.slug === "ozonoterapia" && city.slug === "malo"
 
   // Ottimizzazione specifica per Medicina Legale a Padova
+  const sede = sedi[city.slug as keyof typeof sedi]
+
   const isMedicinaLegalePadova =
     service.slug === "medicina-legale" && city.slug === "padova"
 
@@ -350,7 +352,7 @@ export function generateLocalSEO(
       "@context": "https://schema.org",
       // A Padova per medicina legale descriviamo il professionista, non una sede autonoma.
       "@type": isMedicinaLegalePadova ? "Physician" : ["MedicalBusiness", "LocalBusiness"],
-      name: `Dott. Maico Battistello - ${serviceLabel} ${city.name}`,
+      name: "Dott. Maico Battistello",
       image: "https://dottmaicobattistello.it/images/Ritratto%20del%20medico%20in%20clinica.png",
       description:
         `${serviceLabel} a ${city.name} con il Dott. Maico Battistello`,
@@ -358,27 +360,15 @@ export function generateLocalSEO(
       ...(!isMedicinaLegalePadova ? {
         address: {
           "@type": "PostalAddress",
-          ...(city.slug === "schio"
-            ? { streetAddress: "Via Europa 41", addressLocality: "Santorso" }
-            : { addressLocality: city.name }),
-          addressRegion: "Veneto",
+          streetAddress: sede.via,
+          addressLocality: sede.localita,
+          postalCode: sede.cap,
+          addressRegion: sede.provincia,
           addressCountry: "IT",
-          postalCode:
-            city.slug === "padova"
-              ? "35100"
-              : city.slug === "marostica"
-                ? "36063"
-                : city.slug === "malo"
-                  ? "36034"
-                  : city.slug === "schio"
-                    ? "36014"
-                    : "",
         },
-
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: city.coordinates.lat,
-          longitude: city.coordinates.lng,
+        location: {
+          "@type": "Place",
+          name: sede.struttura,
         },
       } : {}),
 

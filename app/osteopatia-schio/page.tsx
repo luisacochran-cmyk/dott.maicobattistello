@@ -7,6 +7,7 @@ import {
   LandingNota,
   LandingLink,
 } from "@/components/landing-layout"
+import SedeRiquadro from "@/components/sede-riquadro"
 
 const city = cities.find((c) => c.slug === "schio")!
 const service = services.find((s) => s.slug === "osteopatia")!
@@ -80,6 +81,8 @@ export default function OsteopatiaSchioPage() {
       ]}
       datiStrutturati={seoData.structuredData}
     >
+      <SedeRiquadro citta="schio" />
+
       <LandingSezione
         etichetta="Quando rivolgersi"
         titolo={`Quando rivolgersi a un osteopata a ${city.name}`}
@@ -107,9 +110,8 @@ export default function OsteopatiaSchioPage() {
         titolo="Osteopatia a Schio e nell'Alto Vicentino"
       >
         <p>
-          La sede del <strong>Centro Medico Medicalis</strong>, in Via Europa 41 a
-          Santorso, è alle porte di <strong>Schio</strong> ed è comoda anche
-          per chi vive a{" "}
+          La sede di Santorso, alle porte di <strong>Schio</strong>, è comoda
+          anche per chi vive a{" "}
           <strong>Thiene, Piovene Rocchette, Torrebelvicino e Marano Vicentino</strong>
           , oltre che negli altri comuni dell&apos;Alto Vicentino.
         </p>
