@@ -127,10 +127,7 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
       isValid = false
     }
 
-    if (!formData.email.trim()) {
-      errors.email = "L'email è obbligatoria"
-      isValid = false
-    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
+    if (formData.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
       errors.email = "Inserisci un indirizzo email valido"
       isValid = false
     }
@@ -151,34 +148,34 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
       setAnimateError(true)
     }
 
-    return isValid
+    return errors
   }
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setSubmitStatus(null)
 
-    // Controllo consenso privacy
-    if (!formData.privacyConsent) {
+    // Controlla tutto insieme: campi e consenso privacy
+    const errors = validateForm()
+    const ordine = ["firstName", "lastName", "email", "phone", "reason"] as const
+    const primoErrore = ordine.find((campo) => errors[campo])
+    const manca = !formData.privacyConsent
+
+    if (manca) {
       setCheckboxError(true)
       const checkbox = document.getElementById("privacy-checkbox-container")
       checkbox?.classList.add("animate-shake")
       setTimeout(() => {
         checkbox?.classList.remove("animate-shake")
       }, 500)
-      return
     }
 
-    // Controllo campi obbligatori
-    const isValid = validateForm()
-    if (!isValid) {
-      const firstErrorField = Object.keys(formErrors).find((key) => formErrors[key as keyof typeof formErrors])
-
-      if (firstErrorField) {
-        setFieldAnimation(firstErrorField)
-        const element = document.getElementById(firstErrorField)
-        element?.focus()
-      }
+    if (primoErrore || manca) {
+      const id = primoErrore ?? "privacy-checkbox-container"
+      if (primoErrore) setFieldAnimation(primoErrore)
+      const element = document.getElementById(id)
+      element?.scrollIntoView({ behavior: "smooth", block: "center" })
+      if (primoErrore) element?.focus({ preventScroll: true })
       return
     }
 
@@ -358,7 +355,7 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
                   </button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className={`space-y-5 ${animateError ? "animate-shake" : ""}`}>
+                <form onSubmit={handleSubmit} noValidate className={`space-y-5 ${animateError ? "animate-shake" : ""}`}>
                   <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
                     <label htmlFor="website">Lascia vuoto questo campo</label>
                     <input
@@ -426,7 +423,7 @@ export default function ContactForm({ comePagina = false }: { comePagina?: boole
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
                       <label htmlFor="email" className={etichettaCampo}>
-                        Email *
+                        Email (facoltativa)
                       </label>
                       <input
                         type="email"

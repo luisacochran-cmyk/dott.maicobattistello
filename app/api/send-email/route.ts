@@ -66,7 +66,7 @@ export async function POST(request: Request) {
     const valido =
       firstName.length >= 1 && firstName.length <= 100 &&
       lastName.length >= 1 && lastName.length <= 100 &&
-      email.length <= 200 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) &&
+      email.length <= 200 && (email === "" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) &&
       phone.length <= 30 && /^[0-9+()\s./-]{6,30}$/.test(phone) &&
       reason.length >= 1 && reason.length <= 3000
 
@@ -100,7 +100,7 @@ export async function POST(request: Request) {
       from: '"Sito Web Dott. Battistello" <maico.battistello@gmail.com>',
       to: "maico.battistello@gmail.com",
       subject: `Nuovo contatto dal sito: ${firstName} ${lastName}`.replace(/[\r\n]/g, " "),
-      replyTo: email,
+      ...(email ? { replyTo: email } : {}),
       text: `
         Nuovo messaggio ricevuto dal modulo di contatto del sito web.
 
@@ -108,7 +108,7 @@ export async function POST(request: Request) {
 
         DATI DEL CONTATTO:
         Nome: ${firstName} ${lastName}
-        Email: ${email}
+        Email: ${email || "non indicata"}
         Telefono: ${phone}
 
         MOTIVO DEL CONTATTO:
@@ -122,7 +122,7 @@ export async function POST(request: Request) {
           <p style="color: #666; font-size: 14px;">Data: ${formattedDate}</p>
           <h3 style="margin-top: 20px; color: #333;">Dati del contatto:</h3>
           <p><strong>Nome:</strong> ${n}</p>
-          <p><strong>Email:</strong> ${e}</p>
+          <p><strong>Email:</strong> ${e || "non indicata"}</p>
           <p><strong>Telefono:</strong> ${t}</p>
           <h3 style="margin-top: 20px; color: #333;">Motivo del contatto:</h3>
           <div style="background-color: #f5f5f5; padding: 15px; border-radius: 4px;">${r}</div>
