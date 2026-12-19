@@ -5,7 +5,7 @@ import Image from "next/image"
 import Link from "next/link"
 
 export const metadata = {
-  title: "Osteopatia a Marostica, Schio, Malo e Padova | Dott. Maico Battistello",
+  title: "Osteopata medico chirurgo | Dott. Maico Battistello",
   description:
     "Osteopatia per dolori muscolo-scheletrici, cervicalgia, lombalgia e problematiche posturali. Visite a Marostica, Schio, Malo e Padova.",
   alternates: {

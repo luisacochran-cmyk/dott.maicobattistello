@@ -34,6 +34,10 @@ export function generateMetadata({ params }: Props): Metadata {
       title: articolo.titolo,
       description: articolo.descrizione,
       type: "article",
+      url: `https://dottmaicobattistello.it/blog/${articolo.slug}`,
+      siteName: "Dott. Maico Battistello",
+      locale: "it_IT",
+      images: [{ url: `https://dottmaicobattistello.it${articolo.immagine}`, alt: articolo.titolo }],
     },
   }
 }

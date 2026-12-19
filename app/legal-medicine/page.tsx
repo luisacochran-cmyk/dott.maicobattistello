@@ -5,7 +5,7 @@ import Breadcrumb from "@/components/breadcrumb"
 import ContactForm from "@/components/contact-form"
 
 export const metadata = {
-  title: "Consulenza medico legale a Padova, Marostica, Schio e Malo | Dott. Maico Battistello",
+  title: "Medico legale: consulenze e perizie | Dott. Battistello",
   description:
     "Consulenza medico legale e perizie per incidenti stradali, infortuni e malattie. Valutazione accurata del danno biologico e invalidità permanente. Padova, Marostica, Schio e Malo.",
   alternates: {
@@ -61,7 +61,7 @@ export default function LegalMedicinePage() {
             <div>
               <p className={etichetta}>Medicina legale e assicurativa</p>
               <h1 className="text-[2.25rem] md:text-5xl font-semibold leading-tight tracking-tight text-slate-900 mb-5">
-                Cos&apos;è la Medicina Legale<span className="text-[#0066CC]">?</span>
+                Medico legale: consulenze, perizie e valutazione del danno
               </h1>
               <p className="-mt-2 mb-5 text-lg md:text-xl text-slate-600">
                 Consulenza medico legale e perizie per incidenti stradali, infortuni e invalidità.
@@ -69,10 +69,14 @@ export default function LegalMedicinePage() {
               <div className="h-1 w-16 rounded-full bg-[#E8CFB0] mb-7" aria-hidden="true" />
               <div className={`space-y-5 ${testo}`}>
                 <p>
-                  La medicina legale è la disciplina che mette in relazione <strong>scienza medica e diritto</strong>. Si occupa di analizzare e valutare, secondo criteri scientifici, gli aspetti <strong>clinici, diagnostici e prognostici</strong> di un evento lesivo o di una patologia, al fine di stabilirne le <strong>conseguenze giuridiche, assicurative o risarcitorie</strong>.
+                  Il Dott. Maico Battistello, specialista in Medicina Legale, offre <strong>visite e consulenze medico legali</strong>: valutazione del <strong>danno alla persona</strong> dopo incidenti stradali e infortuni, anche sul lavoro, assistenza come <strong>consulente tecnico di parte (CTP)</strong>, pratiche per <strong>polizze infortuni e malattia</strong> e visite con il medico dell&apos;assicurazione.
                 </p>
                 <p>
-                  In ambito pratico, la medicina legale interviene in tutte le situazioni in cui è necessario un <strong>parere tecnico qualificato</strong> per chiarire l&apos;entità del danno alla persona, la correttezza delle cure e la <strong>relazione causale tra evento e menomazione</strong>. Questa disciplina è quindi un punto d&apos;incontro tra il mondo della medicina e quello della giustizia, con l&apos;obiettivo di tutelare il paziente e garantire equità nelle valutazioni medico-assicurative.
+                  La medicina legale mette in relazione <strong>scienza medica e diritto</strong>: serve un <strong>parere tecnico qualificato</strong> per chiarire l&apos;entità del danno, la correttezza delle cure e il legame tra evento e menomazione. Per capire quando serve e come si svolge, leggi{" "}
+                  <Link href="/blog/medicina-legale-quando-serve-come-funziona" className="text-[#0066CC] underline underline-offset-4">
+                    Medicina legale: quando serve e come funziona
+                  </Link>
+                  .
                 </p>
               </div>
             </div>

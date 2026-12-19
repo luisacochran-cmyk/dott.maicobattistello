@@ -317,6 +317,20 @@ export function TreatmentsSection() {
                     </Link>
                   ))}
                 </div>
+                <p className="mt-6 text-base text-slate-600">
+                  Osteopata a{" "}
+                  {["Marostica", "Schio", "Malo", "Padova"].map((c, i) => (
+                    <span key={c}>
+                      {i > 0 && " · "}
+                      <Link
+                        href={`/osteopatia-${c.toLowerCase()}`}
+                        className="text-[#0066CC] hover:underline underline-offset-4"
+                      >
+                        {c}
+                      </Link>
+                    </span>
+                  ))}
+                </p>
               </div>
             </AnimatedScrollElement>
           </div>

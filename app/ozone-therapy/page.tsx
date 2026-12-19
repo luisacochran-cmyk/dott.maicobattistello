@@ -8,7 +8,7 @@ import VideoPlayer from "@/components/video-player"
 import { VIDEO_GAET, VIDEO_PAET } from "@/lib/video"
 
 export const metadata = {
-  title: "Ozonoterapia a Marostica, Schio, Malo e Padova | Dott. Maico Battistello",
+  title: "Ozonoterapia: infiltrazioni, GAET e PAET | Dott. Battistello",
   description:
     "Ozonoterapia per dolore cronico, ernie, artrosi, infiammazione e recupero funzionale. Grande e Piccola Autoemoterapia. Visite a Marostica, Schio, Malo e Padova.",
   alternates: {

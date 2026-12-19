@@ -6,7 +6,7 @@ import AnimatedScrollElement from "@/components/animated-scroll-element"
 import QuadrantCarousel from "@/components/quadrant-carousel"
 
 export const metadata = {
-  title: "Ozonoterapia e Osteopatia a Marostica, Schio, Malo e Padova | Dott. Maico Battistello",
+  title: "Ozonoterapia e osteopatia insieme | Dott. Battistello",
   description:
     "L'approccio integrato del Dott. Maico Battistello: ossigeno-ozonoterapia e osteopatia in un unico percorso per dolore, infiammazione e recupero funzionale.",
   alternates: {

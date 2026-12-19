@@ -136,6 +136,11 @@ const nextConfig = {
       destination: '/medicina-legale-padova',
         permanent: true,
       },
+      {
+        source: '/ozonoterapia-vicenza',
+        destination: '/ozonoterapia',
+        permanent: true,
+      },
     ]
   },
   eslint: {
@@ -149,7 +154,7 @@ const nextConfig = {
     // in base al dispositivo, invece di inviare sempre l'originale a piena grandezza.
     domains: ['hebbkx1anhila5yf.public.blob.vercel-storage.com', 'dottmaicobattistello.it'],
     formats: ['image/avif', 'image/webp'],
-    dangerouslyAllowSVG: true,
+    dangerouslyAllowSVG: false,
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
   poweredByHeader: false,

@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { Menu, X, Calendar } from "lucide-react";
+import { Menu, X, Calendar, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
@@ -154,6 +154,15 @@ export default function Navbar({ onMenuToggle = () => {} }: NavbarProps) {
               <span>Prenota</span>
             </Link>
           </nav>
+
+          {/* Telefono: un tocco per chiamare, solo su mobile */}
+          <a
+            href="tel:+393487383372"
+            className="lg:hidden ml-auto -mr-3 inline-flex h-10 w-10 items-center justify-center rounded-md text-white hover:bg-white/10 relative z-10"
+            aria-label="Chiama il Dott. Battistello"
+          >
+            <Phone className="h-5 w-5" />
+          </a>
 
           {/* Mobile Navigation Toggle */}
           <Button
