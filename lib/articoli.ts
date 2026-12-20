@@ -45,7 +45,7 @@ export const articoli: Articolo[] = [
       "Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Manual Therapy. 2016;23:57-68.",
       "Millar NL, et al. Tendinopathy. Nature Reviews Disease Primers. 2021;7(1):1.",
     ],
-    contenuto: `**Pettinarsi, allacciare il reggiseno, prendere un piatto dallo scaffale alto.** Sono gesti che non pensiamo nemmeno di fare, finché la spalla non comincia a protestare. E spesso il dolore non si ferma di giorno: la notte non si riesce a dormire sul fianco, a volte nemmeno a pancia in su.
+    contenuto: `**Pettinarsi, infilare una giacca, prendere un piatto dallo scaffale alto.** Sono gesti che non pensiamo nemmeno di fare, finché la spalla non comincia a protestare. E spesso il dolore non si ferma di giorno: la notte non si riesce a dormire sul fianco, a volte nemmeno a pancia in su.
 
 ### Una parola, tante cause diverse
 
