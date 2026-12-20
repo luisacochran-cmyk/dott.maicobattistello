@@ -97,7 +97,7 @@ export async function POST(request: Request) {
     const r = pulisci(reason).replace(/\n/g, "<br>")
 
     const mailOptions = {
-      from: '"Sito Web Dott. Battistello" <maico.battistello@gmail.com>',
+      from: `"Sito Web Dott. Battistello" <${process.env.GMAIL_USER}>`,
       to: "maico.battistello@gmail.com",
       subject: `Nuovo contatto dal sito: ${firstName} ${lastName}`.replace(/[\r\n]/g, " "),
       ...(email ? { replyTo: email } : {}),
