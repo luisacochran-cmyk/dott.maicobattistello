@@ -45,71 +45,43 @@ export const articoli: Articolo[] = [
       "Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Manual Therapy. 2016;23:57-68.",
       "Millar NL, et al. Tendinopathy. Nature Reviews Disease Primers. 2021;7(1):1.",
     ],
-    contenuto: `**Pettinarsi, allacciare il reggiseno, prendere un piatto dallo scaffale alto. E di notte non riuscire a dormire sul fianco o a pancia in su.**
+    contenuto: `**Pettinarsi, allacciare il reggiseno, prendere un piatto dallo scaffale alto.** Sono gesti che non pensiamo nemmeno di fare, finché la spalla non comincia a protestare. E spesso il dolore non si ferma di giorno: la notte non si riesce a dormire sul fianco, a volte nemmeno a pancia in su.
 
-Il dolore alla spalla toglie gesti semplici, e spesso anche il sonno.
+### Una parola, tante cause diverse
 
-### Perché fa male la spalla?
+Un tempo si diceva "periartrite" e si metteva tutto insieme. Oggi sappiamo che dietro il male alla spalla ci sono situazioni diverse.
 
-Le cause più frequenti sono:
+La più frequente riguarda i **tendini della cuffia dei rotatori**, quelli che muovono la spalla: si sovraccaricano, si infiammano o si usurano. Altre volte a infiammarsi è la **borsa**, la piccola sacca che aiuta i tendini a scorrere. Nel tendine possono formarsi **depositi di calcio**, a volte molto dolorosi. Nella **spalla congelata** l'articolazione si irrigidisce poco a poco, in tutti i movimenti. E poi c'è l'**artrosi**, della spalla o del piccolo snodo tra clavicola e acromion.
 
-• **tendini della cuffia dei rotatori**: sovraccarico, infiammazione (tendinite) o usura dei tendini che muovono la spalla
-• **borsite**: infiammazione della piccola "sacca" che fa scorrere i tendini
-• **tendinite calcifica**: depositi di calcio nel tendine, a volte molto dolorosi
-• **spalla congelata** (capsulite adesiva): la spalla si irrigidisce progressivamente in tutti i movimenti
-• **artrosi** della spalla o dell'articolazione acromion-clavicolare
-• **dolore che arriva dal collo**
+### Quando il dolore arriva da più lontano
 
-Il vecchio termine "periartrite" raccoglieva molte di queste situazioni insieme.
+Non sempre il problema nasce nella spalla. Una parte del dolore può arrivare dal **collo**. Una scapola che si muove poco, o una schiena rigida all'altezza delle scapole, costringono la spalla a lavorare in posizioni sfavorevoli, e i tendini pagano il conto.
 
-### La spalla e il collo sono collegati?
+Per questo, quando visito una spalla, guardo anche collo, scapola, coste e postura.
 
-Sì, molto. Una parte del dolore alla spalla può arrivare dalla colonna cervicale. E una scapola che si muove poco, o una schiena dorsale rigida, costringono la spalla a lavorare in posizioni sfavorevoli.
+### Ozonoterapia e osteopatia, nella stessa seduta
 
-Per questo la valutazione non riguarda solo la spalla, ma anche **collo, scapola, coste e postura**.
+Con l'**ossigeno-ozonoterapia** agisco sull'infiammazione e sul dolore, con infiltrazioni dentro e attorno all'articolazione, nei tessuti e nei punti dei tendini coinvolti. Con l'**osteopatia** lavoro sulla mobilità della spalla, della scapola, del collo e della schiena, per ridurre i compensi che sovraccaricano i tendini.
 
-### Quando posso aiutarti?
+Sono due discipline diverse, che si completano: per questo le integro nella stessa seduta. Una valutazione può esserti utile:
 
-Può essere utile una valutazione in caso di:
+• se ti fa male alzare il braccio o portarlo dietro la schiena
+• se il dolore ti sveglia la notte
+• se la spalla si sta irrigidendo
+• se una tendinite o una calcificazione già diagnosticata non migliora
+• se insieme alla spalla sono rigidi anche il collo o la parte alta della schiena
 
-• **dolore quando si alza il braccio** o lo si porta dietro la schiena
-• **dolore notturno**, con difficoltà a dormire sul fianco
-• **spalla che si irrigidisce** progressivamente
-• **tendinite o calcificazione già diagnosticata** che non migliora
-• **dolore alla spalla insieme a rigidità** del collo o della parte alta della schiena
+Modalità e numero di sedute le decidiamo insieme dopo la visita. Approfondisci: [Ozonoterapia + Osteopatia](/ozonoterapia-osteopatia)
 
-### Quando devo preoccuparmi?
+**I segnali da non sottovalutare.** Rivolgiti in tempi rapidi al medico di base o al pronto soccorso se, dopo una caduta o un trauma, non riesci ad alzare il braccio, se la spalla è deformata o molto gonfia, o se c'è febbre con la spalla calda e arrossata. **Se il dolore alla spalla, soprattutto la sinistra, arriva con affanno, oppressione al petto o sudorazione, chiama subito il 118.**
 
-Serve invece **in tempi rapidi** il medico di base o, nei casi più gravi, il pronto soccorso o il 118, se:
+### Nel frattempo, cosa puoi fare
 
-• dopo una caduta o un trauma **non riesci ad alzare il braccio**
-• la spalla è **deformata** o molto gonfia
-• c'è **febbre** con spalla calda e arrossata
-• il dolore alla spalla, soprattutto la sinistra, compare con **affanno, oppressione al petto o sudorazione**: in questo caso chiama subito il 118
+La tentazione è tenere il braccio fermo, ma è meglio **muoverlo con dolcezza**, entro il limite del dolore: aiuta la spalla a non irrigidirsi. Per un periodo conviene **evitare i gesti ripetuti sopra la testa** e i carichi pesanti. Di notte, un **cuscino sotto il braccio** può alleggerire la spalla e farti dormire meglio.
 
-### Che cosa può fare l'ozonoterapia?
+"Male alla spalla" può voler dire cose molto diverse. Capire quale struttura è coinvolta, e perché, è il primo passo per scegliere il percorso giusto.
 
-L'**ossigeno-ozonoterapia** viene utilizzata con infiltrazioni intra-articolari e periarticolari, nei tessuti e nei punti dei tendini coinvolti, per agire sulla componente infiammatoria e dolorosa.
-
-### E l'osteopatia?
-
-L'**osteopatia** lavora sulla mobilità della spalla, della scapola, del collo e di tutta la schiena, per ridurre i compensi che sovraccaricano i tendini.
-
-Nell'approccio del Dott. Maico Battistello le due discipline sono differenti e sinergiche e si integrano nella stessa seduta terapeutica. Modalità e numero di sedute si definiscono dopo la valutazione.
-
-Approfondisci: [Ozonoterapia + Osteopatia](/ozonoterapia-osteopatia)
-
-### Che cosa posso fare io?
-
-• **non tenere il braccio fermo** a lungo: il movimento dolce, entro il limite del dolore, aiuta a non irrigidire la spalla
-• **evitare per un periodo i gesti sopra la testa** ripetuti e i carichi pesanti
-• di notte, un **cuscino sotto il braccio** può alleggerire la spalla
-
-### Il primo passo
-
-"Male alla spalla" può voler dire cose molto diverse. Capire quale struttura è coinvolta, e perché, è il primo passo per scegliere il percorso.
-
-Il Dott. Maico Battistello riceve a Marostica, Padova, Schio e Malo. [Prenota una visita](/contatti).`,
+Ricevo a Marostica, Schio, Malo e Padova. [Prenota una visita](/contatti).`,
   },
   {
     slug: "cervicale-braccio-formicola-cervicobrachialgia",
