@@ -34,6 +34,56 @@ const bibliografiaOzono = [
 
 export const articoli: Articolo[] = [
   {
+    slug: "male-alla-spalla-cause",
+    titolo: "Male alla spalla quando alzi il braccio o di notte: le cause più frequenti",
+    descrizione:
+      "Dolore alla spalla quando alzi il braccio o di notte: tendini, borsite, spalla congelata. Quando preoccuparsi e come ozonoterapia e osteopatia si integrano.",
+    immagine: "/images/ozspalla.jpg",
+    categoria: "Ozonoterapia + Osteopatia",
+    data: "2026-12-21",
+    bibliografia: [
+      "Lewis J. Rotator cuff related shoulder pain: assessment, management and uncertainties. Manual Therapy. 2016;23:57-68.",
+      "Millar NL, et al. Tendinopathy. Nature Reviews Disease Primers. 2021;7(1):1.",
+    ],
+    contenuto: `**Pettinarsi, infilare una giacca, prendere un piatto dallo scaffale alto.** Sono gesti che non pensiamo nemmeno di fare, finché la spalla non comincia a protestare. E spesso il dolore non si ferma di giorno: la notte non si riesce a dormire sul fianco, a volte nemmeno a pancia in su.
+
+### Una parola, tante cause diverse
+
+Un tempo si diceva "periartrite" e si metteva tutto insieme. Oggi sappiamo che dietro il male alla spalla ci sono situazioni diverse.
+
+La più frequente riguarda i **tendini della cuffia dei rotatori**, quelli che muovono la spalla: si sovraccaricano, si infiammano o si usurano. Altre volte a infiammarsi è la **borsa**, la piccola sacca che aiuta i tendini a scorrere. Nel tendine possono formarsi **depositi di calcio**, a volte molto dolorosi. Nella **spalla congelata** l'articolazione si irrigidisce poco a poco, in tutti i movimenti. E poi c'è l'**artrosi**, della spalla o del piccolo snodo tra clavicola e acromion.
+
+### Quando il dolore arriva da più lontano
+
+Non sempre il problema nasce nella spalla. Una parte del dolore può arrivare dal **collo**. Una scapola che si muove poco, o una schiena rigida all'altezza delle scapole, costringono la spalla a lavorare in posizioni sfavorevoli, e i tendini pagano il conto.
+
+Per questo, quando visito una spalla, guardo anche collo, scapola, coste e postura.
+
+### Ozonoterapia e osteopatia, nella stessa seduta
+
+Con l'**ossigeno-ozonoterapia** agisco sull'infiammazione e sul dolore, con infiltrazioni dentro e attorno all'articolazione, nei tessuti e nei punti dei tendini coinvolti. Con l'**osteopatia** lavoro sulla mobilità della spalla, della scapola, del collo e della schiena, per ridurre i compensi che sovraccaricano i tendini.
+
+Sono due discipline diverse, che si completano: per questo le integro nella stessa seduta. Una valutazione può esserti utile:
+
+• se ti fa male alzare il braccio o portarlo dietro la schiena
+• se il dolore ti sveglia la notte
+• se la spalla si sta irrigidendo
+• se una tendinite o una calcificazione già diagnosticata non migliora
+• se insieme alla spalla sono rigidi anche il collo o la parte alta della schiena
+
+Modalità e numero di sedute le decidiamo insieme dopo la visita. Approfondisci: [Ozonoterapia + Osteopatia](/ozonoterapia-osteopatia)
+
+**I segnali da non sottovalutare.** Rivolgiti in tempi rapidi al medico di base o al pronto soccorso se, dopo una caduta o un trauma, non riesci ad alzare il braccio, se la spalla è deformata o molto gonfia, o se c'è febbre con la spalla calda e arrossata. **Se il dolore alla spalla, soprattutto la sinistra, arriva con affanno, oppressione al petto o sudorazione, chiama subito il 118.**
+
+### Nel frattempo, cosa puoi fare
+
+La tentazione è tenere il braccio fermo, ma è meglio **muoverlo con dolcezza**, entro il limite del dolore: aiuta la spalla a non irrigidirsi. Per un periodo conviene **evitare i gesti ripetuti sopra la testa** e i carichi pesanti. Di notte, un **cuscino sotto il braccio** può alleggerire la spalla e farti dormire meglio.
+
+"Male alla spalla" può voler dire cose molto diverse. Capire quale struttura è coinvolta, e perché, è il primo passo per scegliere il percorso giusto.
+
+Ricevo a Marostica, Schio, Malo e Padova. [Prenota una visita](/contatti).`,
+  },
+  {
     slug: "cervicale-braccio-formicola-cervicobrachialgia",
     titolo: "Cervicale e braccio che formicola: da dove nasce il dolore",
     descrizione:
